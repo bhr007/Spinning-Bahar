@@ -59,7 +59,13 @@ std::vector<std::string> glyphFor(char ch) {
 }
 
 uint8_t clampByte(float v) {
-  int iv = static_cast<int>(v + 0.5f);
+  // Clamp the float to [0, 255] BEFORE converting to int to avoid
+  // undefined behavior on out-of-range or NaN inputs.
+  float clamped = std::clamp(v, 0.0f, 255.0f);
+  if (std::isnan(clamped)) {
+    clamped = 0.0f;
+  }
+  int iv = static_cast<int>(clamped + 0.5f);
   return static_cast<uint8_t>(std::clamp(iv, 0, 255));
 }
 
@@ -89,6 +95,8 @@ void putHudText(std::vector<Cell> &frame, int screenW, int screenH, int row,
     }
   }
 }
+
+///////
 
 void drawHudChrome(std::vector<Cell> &frame, int screenW, int screenH, int tick,
                    int yawDeg) {
