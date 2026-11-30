@@ -1,0 +1,47 @@
+Last login: Fri Nov 27 12:57:57 on ttys029
+bhr.shkh@MacBook-Pro-3 ~ % cd /Users/bhr.shkh/Desktop/Research/Contributions/Spinning-Bahar
+bhr.shkh@MacBook-Pro-3 Spinning-Bahar % nano ~/.zshrc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  UW PICO 5.09              File: /Users/bhr.shkh/.zshrc              Modified  
+
+# OpenRouter API Configuration
+export OPENROUTER_API_KEY="sk-or-v1-f45fae9e19ef6c4bbe134e70207dd4abee294ea5673$
+ # OpenRouter API Configuration
+export OPENROUTER_API_KEY="sk-or-v1-YOUR_API_KEY_HERE"
+
+export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
+export ANTHROPIC_AUTH_TOKEN="$OPENROUTER_API_KEY"
+export ANTHROPIC_API_KEY=""
+
+# Enable OpenRouter model discovery
+export CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY=1
+. "$HOME/.local/bin/env"
+
+
+
+
+
+
+
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T To Spell  
